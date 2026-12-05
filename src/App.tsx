@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import {
   Activity, AudioLines, BookOpen, ChevronDown, CircleHelp, Clapperboard,
-  FileVideo, FolderOpen, Gauge, Layers3, Menu, Mic2, Plus, Search,
+  FileVideo, FolderOpen, Gauge, Layers3, Menu, Plus, Search,
   Settings2, Sparkles, WandSparkles, X, Play, Clock3, MonitorPlay
 } from 'lucide-react'
 
